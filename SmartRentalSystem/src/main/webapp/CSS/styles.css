@@ -1,0 +1,135 @@
+/* GENERAL PAGE RESET */
+body {
+    background: #f5f7fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* CARD GLOBAL STYLE */
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+/* BUTTON STYLING */
+.btn {
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.btn-primary {
+    background: #0066ff;
+}
+
+.btn-primary:hover {
+    background: #004bcc;
+}
+
+.btn-success {
+    background: #28a745;
+}
+
+.btn-success:hover {
+    background: #1f8a38;
+}
+
+.btn-warning {
+    background: #ffbf00;
+    color: black;
+}
+
+.btn-warning:hover {
+    background: #e6ac00;
+}
+
+.btn-danger {
+    background: #dc3545;
+}
+
+.btn-danger:hover {
+    background: #b52a36;
+}
+
+/* FORM INPUTS */
+input, select, textarea {
+    border-radius: 8px !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #0066ff !important;
+    box-shadow: 0 0 4px rgba(0, 102, 255, 0.4) !important;
+}
+
+/* TABLE STYLING */
+table {
+    border-radius: 8px !important;
+    overflow: hidden;
+}
+
+.table th {
+    background: #343a40 !important;
+    color: white !important;
+}
+
+.table td, .table th {
+    vertical-align: middle !important;
+}
+
+/* ROOM CARDS */
+.room-card {
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.15);
+}
+
+/* MATCH SCORE */
+.match-score {
+    font-size: 22px;
+    font-weight: bold;
+    color: #28a745;
+}
+
+/* ALERTS */
+.alert {
+    border-radius: 10px !important;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+    .btn {
+        font-size: 14px;
+    }
+}
+
+
+/* ANIMATED GRADIENT BACKGROUND */
+.animated-bg {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(-45deg, #004e92, #000428, #1a2a6c, #5c258d);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
